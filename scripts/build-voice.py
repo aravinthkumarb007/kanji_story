@@ -12,6 +12,10 @@ Epdi velai seiyudhu:
     pip install edge-tts av numpy
     python scripts/build-voice.py
 """
+# NOTE (v2): narration text is now proper Tamil and v2 audio uses a natural
+# AI Tamil female voice (see scripts/build-voice-v2.py). Do NOT rerun this
+# script for v2: it uses old edge-tts Pallavi/Nanami voices and would
+# overwrite public/audio + src/data/cues.json with the old voice.
 import asyncio
 import glob
 import hashlib
@@ -29,8 +33,8 @@ CLIPS = os.path.join(ROOT, "scripts", "voice-clips")
 RATE = 24000
 VOICES = {"ta": ("ta-IN-PallaviNeural", "+8%"), "ja": ("ja-JP-NanamiNeural", "-12%")}
 
-HOOK = "இந்த கான்ஜி எப்படி ஞாபகம் வெச்சுக்குறது?"
-BEFORE = "முன்னாடி நடந்தது."
+HOOK = "இந்தக் காஞ்சியை எப்படி ஞாபகம் வைத்துக்கொள்வது?"  # v2 proper Tamil text
+BEFORE = "முன்பு நடந்தது."  # v2 proper Tamil text
 
 # Rendu sentence naduvula evlo amaidhi (second). Flow vegam maatha inga maathunga.
 PAUSE = {
