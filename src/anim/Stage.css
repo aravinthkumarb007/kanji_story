@@ -1,0 +1,76 @@
+/* Ella alavum cqw-la (stage agalam = 100cqw). Adhanaala endha screen-layum orae maadhiri theriyum.
+   Mela 92cqw = padam (window). Keezha 33cqw = subtitle (strip). */
+.stage { position: relative; overflow: hidden; container-type: inline-size; aspect-ratio: 100 / 125; background: var(--paper); color: var(--ink); user-select: none; }
+.stage p { margin: 0; }
+.window { position: absolute; inset: 0 0 auto; height: 92cqw; overflow: hidden; }
+.strip { position: absolute; inset: 92cqw 0 0; background: var(--paper); border-top: 1px solid var(--line); }
+.cap { position: absolute; inset: 0; display: grid; place-items: center; padding: 2cqw 6cqw 3cqw; text-align: center; text-wrap: balance; font-size: 6.3cqw; line-height: 1.28; font-weight: 600; visibility: hidden; }
+.cap .w:lang(ja) { font-weight: 600; }
+.cap small { display: block; margin-top: 1cqw; font-size: 4.4cqw; font-weight: 500; line-height: 1.3; color: var(--soft); }
+.cap-combine { font-size: 5.7cqw; }
+.cap-combine small { font-size: 4.8cqw; }
+
+.kanji-svg { fill: none; stroke: currentColor; stroke-width: 5.4; stroke-linecap: round; stroke-linejoin: round; overflow: visible; font-family: var(--jp); font-weight: 600; }
+.grid { fill: none; stroke: var(--grid); stroke-width: .3; }
+.grid .dash { stroke-dasharray: 1.4 1.4; }
+
+/* Periya kanji. .glyph = stage-la left 20, top 16, size 60 (timeline.ts GLYPH) */
+.board { position: absolute; left: 16cqw; top: 12cqw; width: 68cqw; height: 68cqw; z-index: 4; }
+.board .grid { position: absolute; inset: 0; width: 100%; height: 100%; }
+.board .grid path:first-child { stroke-dasharray: 1 2; }
+.board .glyph { position: absolute; left: 4cqw; top: 4cqw; width: 60cqw; height: 60cqw; }
+.pen { stroke: none; fill: var(--shu); }
+.pen circle:first-child { opacity: .2; }
+.stroke-count { position: absolute; left: 0; right: 0; top: 83cqw; text-align: center; font-size: 3.5cqw; line-height: 1.2; color: var(--soft); font-variant-numeric: tabular-nums; visibility: hidden; }
+.stroke-count b { color: var(--ink); font-weight: 700; }
+
+/* Parts */
+.tile { position: absolute; display: grid; align-items: end; justify-items: center; align-content: end; padding: 0 1.5cqw 3.4cqw; border-radius: 3cqw; background: #fff; box-shadow: 0 0 0 1px var(--line), 0 2.4cqw 5cqw -2cqw rgb(24 32 63 / .22); overflow: hidden; }
+.tile .name { font-weight: 700; line-height: 1.1; text-align: center; text-wrap: balance; visibility: hidden; }
+.tile .ja { margin-top: 1.6cqw; display: grid; justify-items: center; gap: .3cqw; color: var(--ink); visibility: hidden; }
+.tile .ja span { font-weight: 600; line-height: 1.2; white-space: nowrap; }
+.tile .ja small { line-height: 1.25; color: var(--soft); white-space: nowrap; }
+.tile .ja[data-row] { grid-auto-flow: column; align-items: baseline; gap: 1.6cqw; }
+.tile .edge { position: absolute; inset: auto 0 0; height: 1.3cqw; background: currentColor; transform: scaleX(0); transform-origin: 0 50%; }
+.picture { position: absolute; left: 22cqw; top: 18cqw; width: 56cqw; }
+.picture svg { display: block; width: 100%; }
+.chip { position: absolute; z-index: 3; border-radius: 2.6cqw; background: #fff; }
+
+/* Kadhai: kamishibai cards */
+.cards { position: absolute; inset: 0; z-index: 2; }
+.card { position: absolute; inset: 0; overflow: hidden; background: #fff; box-shadow: 0 0 5cqw rgb(24 32 63 / .28); transform-origin: 0 100%; }
+.scene { position: absolute; inset: 0; transform-origin: 50% 80%; }
+.scenery { position: absolute; inset: 0; width: 100%; height: 100%; }
+.actors { position: absolute; inset: auto 4cqw 8.5cqw; display: flex; align-items: flex-end; justify-content: center; gap: 4cqw; }
+.spot { position: relative; width: 50cqw; }
+.actors-2 .spot { width: 39cqw; }
+.actors-3 .spot { width: 27cqw; gap: 2cqw; }
+.actors-4 .spot { width: 21cqw; }
+.actor { position: relative; transform-origin: 50% 92%; }
+.actor svg { display: block; width: 100%; overflow: visible; }
+.actor-shadow { position: absolute; left: 14%; right: 14%; bottom: 0; height: 11%; border-radius: 50%; background: rgb(24 32 63 / .2); }
+.paper-prop { padding: 9%; background: #fff; border-radius: 3cqw; box-shadow: 0 1.4cqw 3cqw -1cqw rgb(24 32 63 / .35); }
+
+.past { position: absolute; left: 50%; bottom: 1.2cqw; transform: translateX(-50%); white-space: nowrap; padding: 1cqw 2.6cqw .5cqw; border-radius: 1.4cqw; background: #fff; color: var(--soft); font-size: 3.8cqw; font-weight: 620; line-height: 1.3; }
+
+/* Serkkurom */
+.ring { position: absolute; left: 14cqw; top: 10cqw; width: 72cqw; height: 72cqw; border: 1.2cqw solid var(--shu); border-radius: 50%; visibility: hidden; }
+
+/* Artham */
+.meaning { position: absolute; inset: 0; visibility: hidden; }
+.m-side { position: absolute; left: 51cqw; right: 5cqw; top: 6cqw; height: 49cqw; display: grid; align-content: center; gap: 3.4cqw; }
+.m-text { font-weight: 750; line-height: 1.04; letter-spacing: -.01em; text-wrap: balance; }
+.m-reading { list-style: none; margin: 0; padding: 0; display: grid; gap: 1cqw; font-size: 4.4cqw; line-height: 1.25; }
+.m-reading[data-many] { font-size: 3.8cqw; gap: .4cqw; }
+.m-reading small { color: var(--soft); font-size: .84em; }
+.m-example { position: absolute; left: 6cqw; right: 6cqw; top: 58cqw; height: 27cqw; padding: 0 5cqw; display: flex; align-items: center; justify-content: center; gap: 5cqw; border-radius: 3cqw; background: var(--wash); }
+.m-example .word { font-weight: 600; line-height: 1.2; white-space: nowrap; }
+.m-example .how { font-size: 4.4cqw; line-height: 1.35; color: var(--soft); }
+.m-example .how :lang(ja) { color: var(--ink); }
+
+/* Nyabagam */
+.recall { position: absolute; inset: 60cqw 6cqw 2cqw; z-index: 5; display: grid; place-items: center; align-content: center; gap: 2.6cqw; text-align: center; visibility: hidden; }
+.recall .answer { animation: rise-in .3s cubic-bezier(.2, .8, .3, 1); }
+.recall .answer strong { display: block; font-size: 7.4cqw; line-height: 1.1; font-weight: 750; color: var(--shu); text-wrap: balance; }
+.recall .answer > span { display: block; margin-top: .6cqw; font-size: 4cqw; line-height: 1.3; color: var(--soft); }
+@keyframes rise-in { from { transform: translateY(10px); opacity: 0; } }

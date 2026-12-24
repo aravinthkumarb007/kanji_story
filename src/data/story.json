@@ -1,0 +1,40 @@
+{
+  "chapters": [
+    { "from": 1, "title": "Thatha anuppina petti", "sum": "Kutti-ku Thatha oru petti anuppinaaru. Pathu poottum thorandhaan. Ulla irundhu Aadu-vum Thatha kaditham-um vandhuchu." },
+    { "from": 13, "title": "Japan ticket", "sum": "Japan-ku vaa nu Thatha koopittaaru. Kaditham paadhi erinjuduchu. Amma, Appa uthavi-la Kutti ticket vaangi Aadu-oda kilambinaan." },
+    { "from": 24, "title": "Petti thirudu pochu", "sum": "Japan-la Thatha varala. Oru thirudan petti-a thirudinaan. Kutti adha thirumba eduthu, ulla oru map, appuram Thatha diary kandupidichaan." },
+    { "from": 39, "title": "Meena kudumbam", "sum": "Vazhi thavarina kuzhandhai moolam Kutti Meena-va sandhichaan. Kovil-la paadhi saavi kedaichuchu." },
+    { "from": 56, "title": "Bablu pinnaadi", "sum": "Thirudan Bablu paadhi saavi-a pidungitaan. Avan oru Boss-ku velai paakuraan. Boss-kum Thatha petti venum." },
+    { "from": 69, "title": "Naalu dhisai", "sum": "Yuki teacher oli rathinam pathi sonnaanga. Pazhaya map-oda naalu clue Kutti-a vadakku pakkam oru gopuram-ku kootitu pochu." },
+    { "from": 80, "title": "Singam gopuram", "sum": "Gopurathula Kutti-oda kudumba per irundha paper kedaichuchu. Thatha Japan-la oru veedu vaangirukkaar nu therinjuchu." },
+    { "from": 91, "title": "Thatha veedu", "sum": "Thatha veetla Pinku panni kaaval irundhuchu. Thatha-vum Boss-um pazhaya friends nu paatti sonnaanga. Meena paadhi saavi-a thirumba eduthaa." },
+    { "from": 108, "title": "Velli kadigaaram", "sum": "Thatha oru vaaram munnaadi kilambitaaru. Meen thotti-la irundha avar velli kadigaaram station-ku vazhi kaatuchu." },
+    { "from": 121, "title": "Paadura maram", "sum": "Train-la poi oru kovil sernthaanga. Paadura maram pinnaadi saavi-oda micham paadhi kedaichu, saavi muzhusu aachu." },
+    { "from": 134, "title": "Raja kiraamam", "sum": "Dosa saapta raja, Thatha malai pakkam ponaaru nu sonnaaru. Thatha vilakku-la irundhu malai map kedaichuchu." },
+    { "from": 148, "title": "Malai vazhi", "sum": "Periya maadu, veeran, strong poochi uthavi-la malai uchi-ku ponaanga. Boss-um anga varraan nu therinjuchu." },
+    { "from": 161, "title": "Thatha puzzle", "sum": "Thatha friend kudutha parcel oru puzzle aachu. Meena anna, akka, thangachi vandhaanga. Bablu maattikitu, Thatha nilathuku keezha irukaaru nu sonnaan." },
+    { "from": 176, "title": "Nilathuku keezha", "sum": "Boss-oda town-la Kutti Thatha-va kandupidichaan. Ellarum maattikitaanga. Meena sedi-la neela poo poothuchu. Maadu uthavi-la thappichaanga." },
+    { "from": 195, "title": "Thatha-ku noi", "sum": "Thatha noi-la vizhundhaaru. Oru varusham-kulla marundhu venum. Naalu kaalam thedi, malai mela institute-a kandupidichaanga." },
+    { "from": 207, "title": "Neela poo marundhu", "sum": "Marundhu andha neela poo dhaan. Aana adhukku oli rathinam venum. Kutti rathina mandhiram kathukitaan. Boss avangala guhai-la adaichaan." },
+    { "from": 224, "title": "Boss kottai", "sum": "Friends ellarum onnu sernthaanga. Boss naai friend aachu. Kutti-yum Meena-vum maaru vesham pottu kadal kottai-kulla ponaanga." },
+    { "from": 242, "title": "Boss-oda unmai", "sum": "Boss magal Hana-kum adhe noi. Adhukku dhaan avan ellaam pannaan. Marundhu ellaarukkum podhu nu pesi, Boss friend aanaan." },
+    { "from": 258, "title": "Rathina malai payanam", "sum": "Hana, Boss, Kutti serndhu rathina malai-ku kilambinaanga. Bablu avanga uyir-a kaapaathinaan. Thatha-ku innum oru vaaram dhaan." },
+    { "from": 276, "title": "Rathina thundu", "sum": "Kutti mandhiram-a marandhutaan. Rathina thundu ellaam onna sernthuchu. Adhigaari thirudi odi, police-kitta maattikitaan." },
+    { "from": 289, "title": "Kadaisi train", "sum": "Kadaisi train rathina malai-ku pochu. Orae oru naal micham. Mandhiram thirumba practice. Meena-ku adi pattu, sari aachu." },
+    { "from": 303, "title": "Periya oli", "sum": "Erinja Thatha kiraamam thaandi rathina kovil. Rathina oli-la marundhu ready aachu. Thatha-vum Hana-vum kunam aanaanga. Subham!" }
+  ],
+  "cast": [
+    { "from": 1, "name": "Kutti", "prop": "kutti", "who": "Namma hero" },
+    { "from": 2, "name": "Thatha", "prop": "thatha", "who": "Kutti-oda thatha. Japan-la irukaaru" },
+    { "from": 6, "name": "Aadu", "prop": "sheep", "who": "Petti-la irundhu vandha friend" },
+    { "from": 41, "name": "Meena", "prop": "ponnu", "who": "Kutti-oda friend" },
+    { "from": 26, "name": "Bablu", "prop": "thief", "who": "Petti thirudan" },
+    { "from": 49, "name": "Yuki teacher", "prop": "teacher", "who": "School teacher" },
+    { "from": 61, "name": "Chittu", "prop": "bird", "who": "Vazhi kaatura paravai" },
+    { "from": 70, "name": "Paatti", "prop": "paatti", "who": "Josiyam solluravanga" },
+    { "from": 95, "name": "Pinku", "prop": "pig", "who": "Thatha veetu panni" },
+    { "from": 64, "name": "Boss", "prop": "boss", "who": "Bablu-oda Boss" },
+    { "from": 123, "name": "Adhigaari", "prop": "officer", "who": "Boss aal" },
+    { "from": 248, "name": "Hana", "prop": "hana", "who": "Boss-oda magal" }
+  ]
+}

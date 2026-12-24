@@ -1,0 +1,854 @@
+[
+  {
+    "no": 281,
+    "kanji": "押",
+    "reading": "お（します）",
+    "meaningTanglish": "thalluradhu, amukkuradhu",
+    "parts": [
+      {"text": "扌", "meaningTanglish": "kai", "colour": "#E8274B"},
+      {"text": "甲", "meaningTanglish": "aamai odu", "colour": "#1769E0"}
+    ],
+    "storyTanglish": [
+      "Aamai road-la nikkudhu.",
+      "Kai-ala odu-a thalluraan.",
+      "Thallu thallu! Aamai thoongudhu."
+    ],
+    "acts": ["turtle:pop", "hand:push+turtle", "turtle:sleep"],
+    "exampleWord": "押します",
+    "exampleReading": "おします",
+    "exampleMeaningTanglish": "thalluradhu",
+    "quizQuestion": "kai + aamai odu serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "thalluradhu, amukkuradhu"
+  },
+  {
+    "no": 282,
+    "kanji": "拾",
+    "reading": "ひろ（います）",
+    "meaningTanglish": "porukkuradhu",
+    "parts": [
+      {"text": "扌", "meaningTanglish": "kai", "colour": "#E8274B"},
+      {"text": "合", "meaningTanglish": "seruradhu", "colour": "#1769E0"}
+    ],
+    "storyTanglish": [
+      "Keezha oru coin kedakku!",
+      "Kai-um coin-um serndhuchu.",
+      "Porukkinaan, adhu bottle moodi!"
+    ],
+    "acts": ["coin:blink", "hand:fall+coin", "shock:shake+lid"],
+    "exampleWord": "拾います",
+    "exampleReading": "ひろいます",
+    "exampleMeaningTanglish": "porukkuradhu",
+    "quizQuestion": "kai + seruradhu serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "porukkuradhu"
+  },
+  {
+    "no": 283,
+    "kanji": "捨",
+    "reading": "す（てます）",
+    "meaningTanglish": "thookki podradhu",
+    "parts": [
+      {"text": "扌", "meaningTanglish": "kai", "colour": "#E8274B"},
+      {"text": "舎", "meaningTanglish": "kottagai", "colour": "#1769E0"}
+    ],
+    "storyTanglish": [
+      "Kottagai fulla pazhaya saamaan.",
+      "Kai-ala ellaam thookki potaan.",
+      "Appa-oda file-um pochu. Odu!"
+    ],
+    "acts": ["house:pop+box", "hand:hit+box:fly", "appa:shake+shock:run"],
+    "exampleWord": "捨てます",
+    "exampleReading": "すてます",
+    "exampleMeaningTanglish": "thookki podradhu",
+    "quizQuestion": "kai + kottagai serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "thookki podradhu"
+  },
+  {
+    "no": 284,
+    "kanji": "説",
+    "reading": "セツ",
+    "meaningTanglish": "vilakkam solluradhu",
+    "parts": [
+      {"text": "言", "meaningTanglish": "solluradhu", "colour": "#E8274B"},
+      {"text": "八", "meaningTanglish": "pirikkuradhu", "colour": "#1769E0"},
+      {"text": "兄", "meaningTanglish": "anna", "colour": "#0B8A4B"}
+    ],
+    "storyTanglish": [
+      "Anna oru kadhai solluraaru.",
+      "Pirichu pirichu vilakkam kudukkuraaru.",
+      "Mani pannendu, innum mudiyala!"
+    ],
+    "acts": ["bubble:pop+appa", "bubble:shake+bubble", "clock:spin+sleepy:sleep"],
+    "exampleWord": "説明します",
+    "exampleReading": "せつめいします",
+    "exampleMeaningTanglish": "vilakkam kudukkuradhu",
+    "quizQuestion": "solluradhu + pirikkuradhu + anna serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "vilakkam solluradhu"
+  },
+  {
+    "no": 285,
+    "kanji": "受",
+    "reading": "う（けます）、う（かります）",
+    "meaningTanglish": "vaangikkuradhu (receive)",
+    "parts": [
+      {"text": "⺤", "meaningTanglish": "mela kai", "colour": "#E8274B"},
+      {"text": "冖", "meaningTanglish": "thuni", "colour": "#1769E0"},
+      {"text": "又", "meaningTanglish": "keezha kai", "colour": "#0B8A4B"}
+    ],
+    "storyTanglish": [
+      "Mela oru kai gift kudukkudhu.",
+      "Gift mela azhagaana thuni.",
+      "Keezha kai vaangikichu. Ulla: homework book!"
+    ],
+    "acts": ["hand:drop+gift", "gift:shake", "book:pop+shock"],
+    "exampleWord": "受けます",
+    "exampleReading": "うけます",
+    "exampleMeaningTanglish": "vaangikkuradhu",
+    "quizQuestion": "mela kai + thuni + keezha kai serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "vaangikkuradhu (receive)"
+  },
+  {
+    "no": 286,
+    "kanji": "取",
+    "reading": "と（ります）",
+    "meaningTanglish": "edukkuradhu",
+    "parts": [
+      {"text": "耳", "meaningTanglish": "kaadhu", "colour": "#E8274B"},
+      {"text": "又", "meaningTanglish": "kai", "colour": "#1769E0"}
+    ],
+    "storyTanglish": [
+      "Amma kai kaadhu kitta varudhu.",
+      "Kaadhu-a pudichu thirugunaanga!",
+      "Phone-a eduthukitaanga. Edukkuradhu = grab!"
+    ],
+    "acts": ["hand:walk+ear", "ear:spin", "amma:pop+phone"],
+    "exampleWord": "取ります",
+    "exampleReading": "とります",
+    "exampleMeaningTanglish": "edukkuradhu",
+    "quizQuestion": "kaadhu + kai serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "edukkuradhu"
+  },
+  {
+    "no": 287,
+    "kanji": "席",
+    "reading": "セキ",
+    "meaningTanglish": "seat",
+    "parts": [
+      {"text": "广", "meaningTanglish": "koorai", "colour": "#E8274B"},
+      {"text": "廿", "meaningTanglish": "irubadhu", "colour": "#1769E0"},
+      {"text": "巾", "meaningTanglish": "thuni", "colour": "#0B8A4B"}
+    ],
+    "storyTanglish": [
+      "Koorai keezha irubadhu per.",
+      "Seat-ku mela thuni potu edam pudichaanga.",
+      "Kerchief potta seat yaarudhu? En-udhu!"
+    ],
+    "acts": ["roof:fall+=20", "shirt:fall+chair", "angry:jump+chair"],
+    "exampleWord": "席",
+    "exampleReading": "せき",
+    "exampleMeaningTanglish": "seat",
+    "quizQuestion": "koorai + irubadhu + thuni serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "seat"
+  },
+  {
+    "no": 288,
+    "kanji": "連",
+    "reading": "つ（れます）",
+    "meaningTanglish": "kootitu poradhu",
+    "parts": [
+      {"text": "車", "meaningTanglish": "vandi", "colour": "#E8274B"},
+      {"text": "⻌", "meaningTanglish": "vazhi", "colour": "#1769E0"}
+    ],
+    "storyTanglish": [
+      "Vandi-la thambi-a yethinaan.",
+      "Vazhi fulla kelvi kekuraan.",
+      "Kootitu poradhu easy, badhil solluradhu kashtam!"
+    ],
+    "acts": ["car:pop+baby", "car:run+question", "shock:shake+question"],
+    "exampleWord": "連れて来ます",
+    "exampleReading": "つれてきます",
+    "exampleMeaningTanglish": "kootitu varradhu",
+    "quizQuestion": "vandi + vazhi serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "kootitu poradhu"
+  },
+  {
+    "no": 289,
+    "kanji": "座",
+    "reading": "すわ（ります）",
+    "meaningTanglish": "ukkaarradhu",
+    "parts": [
+      {"text": "广", "meaningTanglish": "koorai", "colour": "#E8274B"},
+      {"text": "从", "meaningTanglish": "rendu aal", "colour": "#1769E0"},
+      {"text": "土", "meaningTanglish": "mannu", "colour": "#0B8A4B"}
+    ],
+    "storyTanglish": [
+      "Koorai keezha rendu aal vandhaanga.",
+      "Mannu mela paai virichaanga.",
+      "Ukkaandhaachu, ippo arattai!"
+    ],
+    "acts": ["roof:fall+kutti+ponnu", "soil:pop", "bubble:shake+kutti+ponnu"],
+    "exampleWord": "座ります",
+    "exampleReading": "すわります",
+    "exampleMeaningTanglish": "ukkaarradhu",
+    "quizQuestion": "koorai + rendu aal + mannu serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "ukkaarradhu"
+  },
+  {
+    "no": 290,
+    "kanji": "変",
+    "reading": "か（えます）、か（わります） / ヘン",
+    "meaningTanglish": "maathuradhu",
+    "parts": [
+      {"text": "亦", "meaningTanglish": "thirumbavum", "colour": "#E8274B"},
+      {"text": "夂", "meaningTanglish": "metuva pora kaal", "colour": "#1769E0"}
+    ],
+    "storyTanglish": [
+      "Thirumbavum dress maathuraan.",
+      "Metuva metuva vera shirt.",
+      "Function mudinjidhu, innum maathuraan!"
+    ],
+    "acts": ["shirt:spin", "shirt:shake+clock", "sad:shake+shirt"],
+    "exampleWord": "変えます",
+    "exampleReading": "かえます",
+    "exampleMeaningTanglish": "maathuradhu",
+    "quizQuestion": "thirumbavum + metuva pora kaal serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "maathuradhu"
+  },
+  {
+    "no": 291,
+    "kanji": "乗",
+    "reading": "の（ります）",
+    "meaningTanglish": "yeruradhu (bus, train)",
+    "parts": [
+      {"text": "乗", "meaningTanglish": "yeruradhu (bus, train)", "colour": "#E8274B"}
+    ],
+    "storyTanglish": [
+      "Oru aal maram mela yeruraan.",
+      "Uchi-la ukkaandhu paakuraan.",
+      "Bus roof mela yerura maadhiri!"
+    ],
+    "acts": ["kutti:rise+tree", "k:pop", "kutti:jump+car"],
+    "exampleWord": "乗ります",
+    "exampleReading": "のります",
+    "exampleMeaningTanglish": "yeruradhu",
+    "quizQuestion": "Indha kanji-ku enna artham, nyabagam irukka?",
+    "quizAnswer": "yeruradhu (bus, train)",
+    "picture": "tree"
+  },
+  {
+    "no": 292,
+    "kanji": "降",
+    "reading": "お（ります）、ふ（ります）",
+    "meaningTanglish": "iranguradhu",
+    "parts": [
+      {"text": "⻖", "meaningTanglish": "malai", "colour": "#E8274B"},
+      {"text": "夂", "meaningTanglish": "oru kaal", "colour": "#1769E0"},
+      {"text": "㐄", "meaningTanglish": "innoru kaal", "colour": "#0B8A4B"}
+    ],
+    "storyTanglish": [
+      "Malai mela Kutti nikkiraan.",
+      "Oru kaal keezha, innoru kaal keezha.",
+      "Iranga aarambichaan, mudivula urundaan!"
+    ],
+    "acts": ["mountain:pop+kutti", "foot:fall+foot:fall", "shock:spin"],
+    "exampleWord": "降ります",
+    "exampleReading": "おります",
+    "exampleMeaningTanglish": "iranguradhu",
+    "quizQuestion": "malai + oru kaal + innoru kaal serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "iranguradhu"
+  },
+  {
+    "no": 293,
+    "kanji": "働",
+    "reading": "はたら（きます）",
+    "meaningTanglish": "velai paakuradhu",
+    "parts": [
+      {"text": "亻", "meaningTanglish": "aal", "colour": "#E8274B"},
+      {"text": "動", "meaningTanglish": "asaiyuradhu", "colour": "#1769E0"}
+    ],
+    "storyTanglish": [
+      "Aal asaiyuraan, odi aadi seiyuraan.",
+      "Kai kaal ellaam busy.",
+      "Boss vandha mattum velai paakuradhu!"
+    ],
+    "acts": ["worker:run", "worker:shake+hammer", "king:pop+worker:jump"],
+    "exampleWord": "働きます",
+    "exampleReading": "はたらきます",
+    "exampleMeaningTanglish": "velai paakuradhu",
+    "quizQuestion": "aal + asaiyuradhu serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "velai paakuradhu"
+  },
+  {
+    "no": 294,
+    "kanji": "残",
+    "reading": "のこ（します）、のこ（ります） / ザン",
+    "meaningTanglish": "michham irukkuradhu",
+    "parts": [
+      {"text": "歹", "meaningTanglish": "elumbu", "colour": "#E8274B"},
+      {"text": "戋", "meaningTanglish": "eetti", "colour": "#1769E0"}
+    ],
+    "storyTanglish": [
+      "Eetti vechu vettaiku ponaanga.",
+      "Ellaarum saaptu mudichaanga.",
+      "Michham elumbu mattum. Naai happy!"
+    ],
+    "acts": ["spear:fly", "crowd:dance+meat", "bone:pop+dog:jump"],
+    "exampleWord": "残ります",
+    "exampleReading": "のこります",
+    "exampleMeaningTanglish": "michham irukkuradhu",
+    "quizQuestion": "elumbu + eetti serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "michham irukkuradhu"
+  },
+  {
+    "no": 295,
+    "kanji": "調",
+    "reading": "しら（べます）",
+    "meaningTanglish": "check pannuradhu",
+    "parts": [
+      {"text": "言", "meaningTanglish": "solluradhu", "colour": "#E8274B"},
+      {"text": "周", "meaningTanglish": "suthuradhu", "colour": "#1769E0"}
+    ],
+    "storyTanglish": [
+      "Detective Kutti suthi suthi paakuraan.",
+      "Ellarum solluradha note pannuraan.",
+      "Check panni paatha, cookie thirudan avane!"
+    ],
+    "acts": ["kutti:walk+question", "bubble:pop+pen:shake", "shock:jump+cake"],
+    "exampleWord": "調べます",
+    "exampleReading": "しらべます",
+    "exampleMeaningTanglish": "check pannuradhu",
+    "quizQuestion": "solluradhu + suthuradhu serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "check pannuradhu"
+  },
+  {
+    "no": 296,
+    "kanji": "続",
+    "reading": "つづ（けます）、つづ（きます）",
+    "meaningTanglish": "thodarradhu",
+    "parts": [
+      {"text": "糸", "meaningTanglish": "nool", "colour": "#E8274B"},
+      {"text": "売", "meaningTanglish": "vikkuradhu", "colour": "#1769E0"}
+    ],
+    "storyTanglish": [
+      "Nool vikkura kadai.",
+      "Nool izhukka izhukka vandhute irukku.",
+      "Serial maadhiri mudiyave illa, thodarum!"
+    ],
+    "acts": ["shop:pop+thread", "thread:spin", "tv:blink+sleepy"],
+    "exampleWord": "続けます",
+    "exampleReading": "つづけます",
+    "exampleMeaningTanglish": "thodarradhu",
+    "quizQuestion": "nool + vikkuradhu serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "thodarradhu"
+  },
+  {
+    "no": 297,
+    "kanji": "練",
+    "reading": "レン",
+    "meaningTanglish": "practice",
+    "parts": [
+      {"text": "糸", "meaningTanglish": "nool", "colour": "#E8274B"},
+      {"text": "東", "meaningTanglish": "kizhakku", "colour": "#1769E0"}
+    ],
+    "storyTanglish": [
+      "Kizhakku-la sooriyan vara munnaadi ezhundhaan.",
+      "Nool korthu korthu practice.",
+      "Noor thadava apram oru button!"
+    ],
+    "acts": ["sun:rise+kutti", "thread:shake", "tick:pop+shirt"],
+    "exampleWord": "練習します",
+    "exampleReading": "れんしゅうします",
+    "exampleMeaningTanglish": "practice pannuradhu",
+    "quizQuestion": "nool + kizhakku serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "practice"
+  },
+  {
+    "no": 298,
+    "kanji": "落",
+    "reading": "お（とします）、お（ちます）",
+    "meaningTanglish": "vizhuradhu",
+    "parts": [
+      {"text": "艹", "meaningTanglish": "ilai", "colour": "#E8274B"},
+      {"text": "氵", "meaningTanglish": "thanni", "colour": "#1769E0"},
+      {"text": "各", "meaningTanglish": "ovvoru", "colour": "#0B8A4B"}
+    ],
+    "storyTanglish": [
+      "Ovvoru ilai-yum keezha vizhudhu.",
+      "Thanni mela midhakkudhu.",
+      "Kutti phone-um thanni-la vizhundhuchu!"
+    ],
+    "acts": ["leaf:fall", "leaf:walk+water", "phone:fall+shock"],
+    "exampleWord": "落とします",
+    "exampleReading": "おとします",
+    "exampleMeaningTanglish": "keezha podradhu",
+    "quizQuestion": "ilai + thanni + ovvoru serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "vizhuradhu"
+  },
+  {
+    "no": 299,
+    "kanji": "寝",
+    "reading": "ね（ます）",
+    "meaningTanglish": "thoonguradhu",
+    "parts": [
+      {"text": "宀", "meaningTanglish": "koorai", "colour": "#E8274B"},
+      {"text": "⺦", "meaningTanglish": "kattil", "colour": "#1769E0"},
+      {"text": "⺕", "meaningTanglish": "kai", "colour": "#0B8A4B"},
+      {"text": "又", "meaningTanglish": "porvai", "colour": "#C2410C", "strokes": [10, 11, 12, 13]}
+    ],
+    "storyTanglish": [
+      "Koorai keezha oru kattil.",
+      "Kai porvai-a izhukkudhu.",
+      "Kutti thoongitaan, phone innum odudhu!"
+    ],
+    "acts": ["roof:fall+bed", "hand:pull+bed", "sleepy:sleep+phone"],
+    "exampleWord": "寝ます",
+    "exampleReading": "ねます",
+    "exampleMeaningTanglish": "thoonguradhu",
+    "quizQuestion": "koorai + kattil + kai + porvai serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "thoonguradhu"
+  },
+  {
+    "no": 300,
+    "kanji": "遅",
+    "reading": "おそ（い）、おく（れます）",
+    "meaningTanglish": "late",
+    "parts": [
+      {"text": "尸", "meaningTanglish": "saanja koorai", "colour": "#E8274B"},
+      {"text": "羊", "meaningTanglish": "aadu", "colour": "#1769E0"},
+      {"text": "⻌", "meaningTanglish": "vazhi", "colour": "#0B8A4B"}
+    ],
+    "storyTanglish": [
+      "Saanja koorai kottagai-la oru aadu.",
+      "Vazhi-la pul saaptute varudhu.",
+      "School bell adichaachu, aadu late!"
+    ],
+    "acts": ["sheep:pop+roof", "sheep:eat+grass", "clock:shake+sheep:run"],
+    "exampleWord": "遅い",
+    "exampleReading": "おそい",
+    "exampleMeaningTanglish": "late",
+    "quizQuestion": "saanja koorai + aadu + vazhi serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "late"
+  },
+  {
+    "no": 301,
+    "kanji": "顔",
+    "reading": "かお",
+    "meaningTanglish": "moonji",
+    "parts": [
+      {"text": "彦", "meaningTanglish": "azhagaana payyan", "colour": "#E8274B"},
+      {"text": "頁", "meaningTanglish": "thala", "colour": "#1769E0"}
+    ],
+    "storyTanglish": [
+      "Oru azhagaana payyan.",
+      "Kannadi-la moonji-a paakuraan.",
+      "Moonji-la oru chutney thuli!"
+    ],
+    "acts": ["happy:pop", "head:pop+window", "shock:blink"],
+    "exampleWord": "顔",
+    "exampleReading": "かお",
+    "exampleMeaningTanglish": "moonji",
+    "quizQuestion": "azhagaana payyan + thala serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "moonji"
+  },
+  {
+    "no": 302,
+    "kanji": "首",
+    "reading": "くび",
+    "meaningTanglish": "kazhuthu",
+    "parts": [
+      {"text": "䒑", "meaningTanglish": "mudi", "colour": "#E8274B", "strokes": [1, 2, 3]},
+      {"text": "自", "meaningTanglish": "moonji", "colour": "#1769E0"}
+    ],
+    "storyTanglish": [
+      "Mela mudi, keezha moonji.",
+      "Rendayum thaanguradhu kazhuthu.",
+      "Mobile paathu paathu kazhuthu vali!"
+    ],
+    "acts": ["head:pop", "head:shake", "sad:shake+phone"],
+    "exampleWord": "首",
+    "exampleReading": "くび",
+    "exampleMeaningTanglish": "kazhuthu",
+    "quizQuestion": "mudi + moonji serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "kazhuthu"
+  },
+  {
+    "no": 303,
+    "kanji": "声",
+    "reading": "こえ",
+    "meaningTanglish": "kural (voice)",
+    "parts": [
+      {"text": "士", "meaningTanglish": "veeran", "colour": "#E8274B"},
+      {"text": "尸", "meaningTanglish": "thonguna mani", "colour": "#1769E0", "strokes": [4, 5, 6, 7]}
+    ],
+    "storyTanglish": [
+      "Veeran mani munnaadi ninnaan.",
+      "Periya kural-la kathunaan.",
+      "Mani thaana adichuchu, kural sema!"
+    ],
+    "acts": ["sword:pop+king", "bubble:grow", "drum:shake+shock"],
+    "exampleWord": "声",
+    "exampleReading": "こえ",
+    "exampleMeaningTanglish": "kural",
+    "quizQuestion": "veeran + thonguna mani serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "kural (voice)"
+  },
+  {
+    "no": 304,
+    "kanji": "都",
+    "reading": "ト",
+    "meaningTanglish": "periya nagaram",
+    "parts": [
+      {"text": "者", "meaningTanglish": "aal", "colour": "#E8274B"},
+      {"text": "⻏", "meaningTanglish": "oor", "colour": "#1769E0"}
+    ],
+    "storyTanglish": [
+      "Oru oor-ku aal vandhaan.",
+      "Innoru aal, innoru aal!",
+      "Oor perusaagi traffic jam. Nagaram!"
+    ],
+    "acts": ["kutti:walk+house", "crowd:walk", "building:grow+car"],
+    "exampleWord": "東京都",
+    "exampleReading": "とうきょうと",
+    "exampleMeaningTanglish": "Tokyo nagaram",
+    "quizQuestion": "aal + oor serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "periya nagaram"
+  },
+  {
+    "no": 305,
+    "kanji": "県",
+    "reading": "ケン",
+    "meaningTanglish": "maavattam",
+    "parts": [
+      {"text": "目", "meaningTanglish": "kannu", "colour": "#E8274B", "strokes": [1, 2, 3, 4, 5, 6]},
+      {"text": "小", "meaningTanglish": "chinnadhu", "colour": "#1769E0"}
+    ],
+    "storyTanglish": [
+      "Collector kannu perusa thorandhaaru.",
+      "Map-la chinna chinna oor.",
+      "Ellaathaiyum paathukkura periya maavattam!"
+    ],
+    "acts": ["eye:grow", "map:pop+house:shrink", "king:pop+map"],
+    "exampleWord": "山口県",
+    "exampleReading": "やまぐちけん",
+    "exampleMeaningTanglish": "Yamaguchi maavattam",
+    "quizQuestion": "kannu + chinnadhu serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "maavattam"
+  },
+  {
+    "no": 306,
+    "kanji": "区",
+    "reading": "ク",
+    "meaningTanglish": "area, ward",
+    "parts": [
+      {"text": "匸", "meaningTanglish": "thorandha petti", "colour": "#E8274B"},
+      {"text": "乂", "meaningTanglish": "cross", "colour": "#1769E0"}
+    ],
+    "storyTanglish": [
+      "Map-la oru petti pottaanga.",
+      "Ulla oru cross mark!",
+      "Idhu en area. Cricket ball inga vandha en-udhu!"
+    ],
+    "acts": ["map:pop", "cross:fall", "angry:jump+ball"],
+    "exampleWord": "目黒区",
+    "exampleReading": "めぐろく",
+    "exampleMeaningTanglish": "Meguro area",
+    "quizQuestion": "thorandha petti + cross serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "area, ward"
+  },
+  {
+    "no": 307,
+    "kanji": "市",
+    "reading": "シ",
+    "meaningTanglish": "city, sandhai",
+    "parts": [
+      {"text": "亠", "meaningTanglish": "koorai", "colour": "#E8274B"},
+      {"text": "巾", "meaningTanglish": "thuni", "colour": "#1769E0"}
+    ],
+    "storyTanglish": [
+      "Koorai keezha thuni kadai.",
+      "Kootam vandhu periya sandhai aachu.",
+      "Sandhai valandhu city aachu! Bargain mattum maarala."
+    ],
+    "acts": ["shirt:pop+roof", "crowd:walk+shop", "building:grow+coin"],
+    "exampleWord": "市民",
+    "exampleReading": "しみん",
+    "exampleMeaningTanglish": "city makkal",
+    "quizQuestion": "koorai + thuni serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "city, sandhai"
+  },
+  {
+    "no": 308,
+    "kanji": "村",
+    "reading": "むら",
+    "meaningTanglish": "kiraamam",
+    "parts": [
+      {"text": "木", "meaningTanglish": "maram", "colour": "#E8274B"},
+      {"text": "寸", "meaningTanglish": "konjam alavu", "colour": "#1769E0"}
+    ],
+    "storyTanglish": [
+      "Konjam maram, konjam veedu.",
+      "Ellarukkum ellaaraiyum theriyum.",
+      "Kiraamam! Un marks Amma-ku munnaadiye theriyum."
+    ],
+    "acts": ["tree:pop+house", "crowd:shake+bubble", "amma:pop+shock"],
+    "exampleWord": "村",
+    "exampleReading": "むら",
+    "exampleMeaningTanglish": "kiraamam",
+    "quizQuestion": "maram + konjam alavu serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "kiraamam"
+  },
+  {
+    "no": 309,
+    "kanji": "民",
+    "reading": "ミン",
+    "meaningTanglish": "makkal",
+    "parts": [
+      {"text": "民", "meaningTanglish": "makkal", "colour": "#E8274B"}
+    ],
+    "storyTanglish": [
+      "Oru kootam onna nikkudhu.",
+      "Ellarum saadharana makkal.",
+      "Bus vandhadhum kootam oduchu!"
+    ],
+    "acts": ["crowd:walk", "k:pop", "car:run+crowd:run"],
+    "exampleWord": "市民",
+    "exampleReading": "しみん",
+    "exampleMeaningTanglish": "city makkal",
+    "quizQuestion": "Indha kanji-ku enna artham, nyabagam irukka?",
+    "quizAnswer": "makkal",
+    "picture": "crowd"
+  },
+  {
+    "no": 310,
+    "kanji": "産",
+    "reading": "サン",
+    "meaningTanglish": "urpathi, pethu edukkuradhu",
+    "parts": [
+      {"text": "立", "meaningTanglish": "nikkuradhu", "colour": "#E8274B"},
+      {"text": "厂", "meaningTanglish": "paarai", "colour": "#1769E0"},
+      {"text": "生", "meaningTanglish": "uyir", "colour": "#0B8A4B"}
+    ],
+    "storyTanglish": [
+      "Paarai pakkathula oru aadu nikkudhu.",
+      "Oru uyir pudhusa vandhuchu!",
+      "Kutti aadu gudhikkudhu. Urpathi success!"
+    ],
+    "acts": ["stone:pop+sheep", "sheep:grow", "sheep:jump+sheep:jump"],
+    "exampleWord": "産業",
+    "exampleReading": "さんぎょう",
+    "exampleMeaningTanglish": "thozhil thurai",
+    "quizQuestion": "nikkuradhu + paarai + uyir serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "urpathi, pethu edukkuradhu"
+  },
+  {
+    "no": 311,
+    "kanji": "林",
+    "reading": "はやし",
+    "meaningTanglish": "thoppu (grove)",
+    "parts": [
+      {"text": "木", "meaningTanglish": "maram", "colour": "#E8274B"},
+      {"text": "木", "meaningTanglish": "maram", "colour": "#1769E0"}
+    ],
+    "storyTanglish": [
+      "Oru maram thaniya bore adichuchu.",
+      "Pakkathula innoru maram nattaanga.",
+      "Rendu maram = thoppu, arattai start!"
+    ],
+    "acts": ["tree:pop", "tree:grow+tree", "tree:dance+tree:dance"],
+    "exampleWord": "林",
+    "exampleReading": "はやし",
+    "exampleMeaningTanglish": "thoppu",
+    "quizQuestion": "maram + maram serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "thoppu (grove)"
+  },
+  {
+    "no": 312,
+    "kanji": "森",
+    "reading": "もり",
+    "meaningTanglish": "kaadu (forest)",
+    "parts": [
+      {"text": "木", "meaningTanglish": "maram", "colour": "#E8274B"},
+      {"text": "木", "meaningTanglish": "maram", "colour": "#1769E0"},
+      {"text": "木", "meaningTanglish": "maram", "colour": "#0B8A4B"}
+    ],
+    "storyTanglish": [
+      "Oru maram, rendu maram.",
+      "Moonaavadhu maram-um vandhuchu.",
+      "Moonu maram = kaadu. Kutti vazhi tholachaan!"
+    ],
+    "acts": ["tree:grow+tree:grow", "tree:fall", "forest:grow+shock"],
+    "exampleWord": "森",
+    "exampleReading": "もり",
+    "exampleMeaningTanglish": "kaadu",
+    "quizQuestion": "maram + maram + maram serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "kaadu (forest)"
+  },
+  {
+    "no": 313,
+    "kanji": "池",
+    "reading": "いけ",
+    "meaningTanglish": "kulam",
+    "parts": [
+      {"text": "氵", "meaningTanglish": "thanni", "colour": "#E8274B"},
+      {"text": "也", "meaningTanglish": "paambu", "colour": "#1769E0"}
+    ],
+    "storyTanglish": [
+      "Kulam-la thanni amaidhiya irukku.",
+      "Oru paambu midhandhu varudhu.",
+      "Kutti neechal oda record break!"
+    ],
+    "acts": ["pond:pop", "snake:walk+pond", "shock:run"],
+    "exampleWord": "池",
+    "exampleReading": "いけ",
+    "exampleMeaningTanglish": "kulam",
+    "quizQuestion": "thanni + paambu serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "kulam"
+  },
+  {
+    "no": 314,
+    "kanji": "門",
+    "reading": "モン",
+    "meaningTanglish": "gate",
+    "parts": [
+      {"text": "門", "meaningTanglish": "gate", "colour": "#E8274B"}
+    ],
+    "storyTanglish": [
+      "Rendu kadhavu serndhu nikkudhu.",
+      "Rendu pakkamum orae maadhiri.",
+      "Gate mela Kutti swing aaduraan!"
+    ],
+    "acts": ["gate:pop", "k:pop", "kutti:shake+gate"],
+    "exampleWord": "門",
+    "exampleReading": "もん",
+    "exampleMeaningTanglish": "gate",
+    "quizQuestion": "Indha shape-a paatha enna nyabagam varudhu?",
+    "quizAnswer": "gate",
+    "picture": "gate"
+  },
+  {
+    "no": 315,
+    "kanji": "薬",
+    "reading": "くすり",
+    "meaningTanglish": "marundhu",
+    "parts": [
+      {"text": "艹", "meaningTanglish": "pul", "colour": "#E8274B"},
+      {"text": "楽", "meaningTanglish": "jaali", "colour": "#1769E0"}
+    ],
+    "storyTanglish": [
+      "Paati oru pul arachaanga.",
+      "Kasappu! Aana udambu jaali aachu.",
+      "Kasakkura pul = nalla marundhu."
+    ],
+    "acts": ["grass:shake+pot", "sad:shake+cup", "happy:jump+pill"],
+    "exampleWord": "薬",
+    "exampleReading": "くすり",
+    "exampleMeaningTanglish": "marundhu",
+    "quizQuestion": "pul + jaali serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "marundhu"
+  },
+  {
+    "no": 316,
+    "kanji": "洗",
+    "reading": "あら（います） / セン",
+    "meaningTanglish": "kazhuvuradhu",
+    "parts": [
+      {"text": "氵", "meaningTanglish": "thanni", "colour": "#E8274B"},
+      {"text": "先", "meaningTanglish": "mudhal-la", "colour": "#1769E0"}
+    ],
+    "storyTanglish": [
+      "Saapida mudhal-la kai kazhuvu!",
+      "Thanni oothu, soap podu.",
+      "Kutti viral nuni mattum nanachaan."
+    ],
+    "acts": ["amma:shake+hand", "water:fall+hand", "amma:shake+shock"],
+    "exampleWord": "洗います",
+    "exampleReading": "あらいます",
+    "exampleMeaningTanglish": "kazhuvuradhu",
+    "quizQuestion": "thanni + mudhal-la serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "kazhuvuradhu"
+  },
+  {
+    "no": 317,
+    "kanji": "進",
+    "reading": "すす（めます）、すす（みます）",
+    "meaningTanglish": "munnaadi poradhu (progress)",
+    "parts": [
+      {"text": "隹", "meaningTanglish": "paravai", "colour": "#E8274B"},
+      {"text": "⻌", "meaningTanglish": "vazhi", "colour": "#1769E0"}
+    ],
+    "storyTanglish": [
+      "Oru paravai vazhi-la nadakkudhu.",
+      "Paravai pinnaadi nadakkaadhu!",
+      "Munnaadi mattum dhaan. Progress!"
+    ],
+    "acts": ["bird:walk+road", "arrowleft:pop+cross", "bird:run"],
+    "exampleWord": "進みます",
+    "exampleReading": "すすみます",
+    "exampleMeaningTanglish": "munnaadi poradhu",
+    "quizQuestion": "paravai + vazhi serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "munnaadi poradhu (progress)"
+  },
+  {
+    "no": 318,
+    "kanji": "暗",
+    "reading": "くら（い）",
+    "meaningTanglish": "iruttu",
+    "parts": [
+      {"text": "日", "meaningTanglish": "sooriyan", "colour": "#E8274B"},
+      {"text": "音", "meaningTanglish": "satham", "colour": "#1769E0"}
+    ],
+    "storyTanglish": [
+      "Sooriyan maraiyudhu.",
+      "Edho oru satham kekudhu!",
+      "Iruttu-la bayam. Adhu Appa kurattai."
+    ],
+    "acts": ["sun:drop", "music:shake+shock", "appa:sleep+zzz"],
+    "exampleWord": "暗い",
+    "exampleReading": "くらい",
+    "exampleMeaningTanglish": "iruttu",
+    "quizQuestion": "sooriyan + satham serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "iruttu"
+  },
+  {
+    "no": 319,
+    "kanji": "光",
+    "reading": "ひかり",
+    "meaningTanglish": "oli (light)",
+    "parts": [
+      {"text": "⺌", "meaningTanglish": "kadhir", "colour": "#E8274B"},
+      {"text": "一", "meaningTanglish": "kodu", "colour": "#1769E0"},
+      {"text": "儿", "meaningTanglish": "kaal", "colour": "#0B8A4B"}
+    ],
+    "storyTanglish": [
+      "Mela moonu kadhir minnudhu.",
+      "Keezha rendu kaal oduthu.",
+      "Torch-a thookkitu oduraan. Oli!"
+    ],
+    "acts": ["bulb:grow", "foot:run", "kutti:run+bulb:blink"],
+    "exampleWord": "光",
+    "exampleReading": "ひかり",
+    "exampleMeaningTanglish": "oli",
+    "quizQuestion": "kadhir + kodu + kaal serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "oli (light)"
+  },
+  {
+    "no": 320,
+    "kanji": "線",
+    "reading": "セン",
+    "meaningTanglish": "kodu, line",
+    "parts": [
+      {"text": "糸", "meaningTanglish": "nool", "colour": "#E8274B"},
+      {"text": "泉", "meaningTanglish": "oottru", "colour": "#1769E0"}
+    ],
+    "storyTanglish": [
+      "Oottru-la irundhu thanni kodu maadhiri varudhu.",
+      "Nool-a nera pidichaanga.",
+      "Adhu dhaan kodu. Train line-um adhe!"
+    ],
+    "acts": ["river:rise", "thread:grow", "train:run"],
+    "exampleWord": "線",
+    "exampleReading": "せん",
+    "exampleMeaningTanglish": "kodu",
+    "quizQuestion": "nool + oottru serndha, indha kanji-ku enna artham?",
+    "quizAnswer": "kodu, line"
+  }
+]
